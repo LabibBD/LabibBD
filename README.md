@@ -4,7 +4,20 @@
 
 I build software at the intersection of **ML systems, software infrastructure, and robotics**, with a focus on efficient inference, reproducible evaluation, and autonomous systems. I care about implementation, testing, and measurable results.
 
-## Selected engineering projects
+## Research engineering
+
+Alongside my independent engineering projects, I work on research in autonomous systems, reinforcement learning, and robotics at Tsinghua University.
+
+| Research group | Role and technical focus |
+| --- | --- |
+| **THU LEAD** | Undergraduate research on LiDAR-based terrain traversability analysis and autonomous path planning in unstructured, off-road environments. |
+| **Department of Automation** | Undergraduate research assistant working on multi-agent reinforcement learning (MARL) and evaluation of intelligent systems. |
+| **iCenter** | Student research team lead working on robotic locomotion, control, ROS 2 integration, and physics-based simulation. |
+| **LLM systems research collaboration** | Early-stage collaborative research planning focused on reproducible evaluation and systems-level experimentation. |
+
+Research descriptions are limited to high-level technical scope. Lab-owned implementations, unpublished results, and manuscripts are not shared here without appropriate authorization.
+
+## Selected independent engineering projects
 
 | Project | Engineering highlights |
 | --- | --- |
@@ -21,13 +34,7 @@ I build software at the intersection of **ML systems, software infrastructure, a
 - [PR #5501](https://github.com/huggingface/lerobot/pull/5501): proposed per-episode initial-state metrics for reproducible, paired evaluation comparisons; 80 relevant local tests passed after rebasing.
 - [Review of PR #5447](https://github.com/huggingface/lerobot/pull/5447#pullrequestreview-6046693884): independently ran evaluator and vector-environment tests (30 passed, 2 skipped) and reproduced an edge case where a missing simulator metric was indistinguishable from a genuine zero.
 
-Both authored PRs are open upstream as of November 25, 2026.
-
-## Research and technical interests
-
-- Multi-agent reinforcement learning and evaluation of intelligent systems.
-- LiDAR-based terrain traversability and autonomous path planning for off-road robotics.
-- GPU computing, ML systems, backend and infrastructure engineering.
+See the linked pull requests for current upstream review status.
 
 ## Technical toolkit
 
