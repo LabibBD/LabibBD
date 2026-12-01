@@ -21,6 +21,7 @@ Research descriptions are limited to high-level technical scope. Lab-owned imple
 
 | Project | Engineering highlights |
 | --- | --- |
+| **[NEXUS](https://github.com/LabibBD/nexus)** | Distributed asynchronous task processing platform with FastAPI, PostgreSQL transactional outboxes, SQS-compatible messaging, DynamoDB audit history and fault recovery. Across 66 local benchmark trials, verified 19,800 job results; achieved 3.7× throughput on a benchmark-only CPU workload with four workers and reduced median duplicate-delivery drain time by 49%. All 128 local regression tests passed (97% statement coverage). [Benchmark methodology and limitations](https://github.com/LabibBD/nexus/blob/main/benchmarks/REPORT.md). |
 | **[VORTEX](https://github.com/LabibBD/vortex-inference)** | C++17/CUDA neural-network inference runtime with GPU memory reuse, graph execution, transformer operators, ONNX conversion and profiling. Passed 30/30 C++/CUDA tests on RTX 5060 Ti; measured 5.1× lower median latency than PyTorch CUDA eager on a defined small FP32 transformer workload ([benchmark conditions and limitations](https://github.com/LabibBD/vortex-inference/blob/main/docs/rtx5060ti_lab_benchmark_2026-11-21.md)). |
 | **[FORGE-CI](https://github.com/LabibBD/forge-ci)** | Python CLI and CI toolkit for reproducible robot-learning evaluation, regression gating, failure analysis, six-dimensional disturbance testing, and automated HTML reporting. Includes a reproducible one-command regression demo and GitHub Actions automation. |
 | **[ARES](https://github.com/LabibBD/ARES)** | ROS 2 autonomous exploration system integrating Nav2, LiDAR-based SLAM, risk-aware frontier selection, and mission evaluation in simulation. A documented single mission achieved 74.37% map coverage and 7/7 successful navigation goals. |
@@ -41,6 +42,7 @@ See the linked pull requests for current upstream review status.
 - **Languages:** C++, Python, CUDA
 - **ML and systems:** PyTorch, ONNX, GPU inference, profiling, numerical validation and benchmarking
 - **Robotics:** ROS 2, Gazebo, MuJoCo, Nav2, SLAM
+- **Backend and infrastructure:** FastAPI, PostgreSQL, SQLAlchemy, SQS-compatible messaging, DynamoDB Local, Docker Compose, Prometheus
 - **Software engineering:** Linux, Git, GitHub Actions, automated testing, CI and reproducible experiments
 
 ## Opportunities and contact
