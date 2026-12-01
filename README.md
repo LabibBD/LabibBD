@@ -11,8 +11,8 @@ Alongside my independent engineering projects, I work on research in autonomous 
 | Research group | Role and technical focus |
 | --- | --- |
 | **THU LEAD** | Undergraduate research on LiDAR-based terrain traversability analysis and autonomous path planning in unstructured, off-road environments. |
-| **Department of Automation** | Undergraduate research assistant working on multi-agent reinforcement learning (MARL) and evaluation of intelligent systems. |
-| **[Z-BOT Research](https://github.com/Z-BOT-Research) (iCenter)** | Student research team lead working on robotic locomotion, control, ROS 2 integration, and physics-based simulation. |
+| **Department of Automation, Tsinghua University** | Undergraduate research assistant working on multi-agent reinforcement learning (MARL) and evaluation of intelligent systems. |
+| **[Z-BOT Research](https://github.com/Z-BOT-Research) (iCenter, Tsinghua University)** | Student research team lead working on robotic locomotion, control, ROS 2 integration, and physics-based simulation. |
 | **LLM systems research collaboration** | Early-stage collaborative research planning focused on reproducible evaluation and systems-level experimentation. |
 
 Research descriptions are limited to high-level technical scope. Lab-owned implementations, unpublished results, and manuscripts are not shared here without appropriate authorization.
